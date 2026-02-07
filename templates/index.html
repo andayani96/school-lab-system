@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Laboratory System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>School Laboratory System</h1>
+        <a href="/logout" class="logout">Logout</a>
+    </div>
+
+    <p class="subtitle">Monitoring & Booking Laboratorium Komputer</p>
+
+    <table>
+        <tr>
+            <th>Waktu</th>
+            <th>Status</th>
+            <th>Peminjam</th>
+            <th>Aksi</th>
+        </tr>
+
+        {% for slot in schedule %}
+        <tr>
+            <td>{{ slot.time }}</td>
+            <td class="{{ 'kosong' if slot.status == 'Kosong' else 'terpakai' }}">
+                {{ slot.status }}
+            </td>
+            <td>{{ slot.user if slot.user else "-" }}</td>
+            <td>
+                {% if slot.status == "Kosong" %}
+                <form method="POST" action="/book" class="inline">
+                    <input type="hidden" name="slot" value="{{ loop.index0 }}">
+                    <input type="text" name="name" placeholder="Nama / Kelas" required>
+                    <button type="submit">Booking</button>
+                </form>
+                {% else %}
+                <a href="/reset/{{ loop.index0 }}" class="reset-btn">Reset</a>
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+
+</body>
+</html>

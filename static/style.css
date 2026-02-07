@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+/* ===== DASHBOARD ===== */
+
+.container {
+    width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logout {
+    text-decoration: none;
+    background: #e74c3c;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #3498db;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.kosong {
+    color: green;
+    font-weight: bold;
+}
+
+.terpakai {
+    color: red;
+    font-weight: bold;
+}
+
+.inline {
+    display: inline-flex;
+    gap: 5px;
+}
+
+input {
+    padding: 6px;
+}
+
+button {
+    background: #2ecc71;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.reset-btn {
+    background: #f39c12;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* ===== LOGIN ===== */
+
+.login-body {
+    height: 100vh;
+    background: linear-gradient(135deg, #3498db, #2ecc71);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    width: 360px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-card h2 {
+    margin-bottom: 5px;
+    color: #2c3e50;
+}
+
+.login-subtitle {
+    margin-bottom: 20px;
+    color: #777;
+    font-size: 14px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background: #2980b9;
+}
+
+.error {
+    color: red;
+    margin-bottom: 10px;
+}
+
+.hint {
+    margin-top: 15px;
+    font-size: 12px;
+    color: gray;
+}
